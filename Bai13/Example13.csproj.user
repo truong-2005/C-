@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_LastSelectedProfileId>D:\NguyenQuangTruong_2123110098_C#\NguyenQuangTruong_2123110098_C#\Example13\Properties\PublishProfiles\FolderProfile.pubxml</_LastSelectedProfileId>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Update="Presentation\IntroForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Presentation\Level1Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Presentation\Level2Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Presentation\Level3Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

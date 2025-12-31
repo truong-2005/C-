@@ -1,0 +1,14 @@
+﻿[
+  {
+    "Id": "T001",
+    "FullName": "Nguyễn Văn An",
+    "Phone": "0909123456",
+    "RoomId": "R001"
+  },
+  {
+    "Id": "T002",
+    "FullName": "Trần Thị Bình",
+    "Phone": "0912345678",
+    "RoomId": "R003"
+  }
+]

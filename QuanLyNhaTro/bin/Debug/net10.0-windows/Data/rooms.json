@@ -1,0 +1,20 @@
+[
+  {
+    "Id": "R001",
+    "RoomName": "Ph\u00F2ng 101",
+    "Price": 1500000,
+    "IsOccupied": false
+  },
+  {
+    "Id": "R002",
+    "RoomName": "Ph\u00F2ng 102",
+    "Price": 1800000,
+    "IsOccupied": true
+  },
+  {
+    "Id": "R003",
+    "RoomName": "Ph\u00F2ng 201",
+    "Price": 2000000,
+    "IsOccupied": false
+  }
+]

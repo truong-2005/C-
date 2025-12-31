@@ -1,0 +1,354 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Example13\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8A3AB1AE-5A87-4ED0-B572-74492E8DBC51}|..\\Game\\Game.csproj|d:\\nguyenquangtruong_2123110098_c#\\nguyenquangtruong_2123110098_c#\\game\\soundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11D33789-97BC-027A-FB26-7EC46A6D29CB}|Example13.csproj|d:\\nguyenquangtruong_2123110098_c#\\nguyenquangtruong_2123110098_c#\\example13\\presentation\\introform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11D33789-97BC-027A-FB26-7EC46A6D29CB}|Example13.csproj|solutionrelative:presentation\\introform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A3AB1AE-5A87-4ED0-B572-74492E8DBC51}|..\\Game\\Game.csproj|d:\\nguyenquangtruong_2123110098_c#\\nguyenquangtruong_2123110098_c#\\game\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A3AB1AE-5A87-4ED0-B572-74492E8DBC51}|..\\Game\\Game.csproj|d:\\nguyenquangtruong_2123110098_c#\\nguyenquangtruong_2123110098_c#\\game\\introform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A3AB1AE-5A87-4ED0-B572-74492E8DBC51}|..\\Game\\Game.csproj|d:\\nguyenquangtruong_2123110098_c#\\nguyenquangtruong_2123110098_c#\\game\\gameoverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A3AB1AE-5A87-4ED0-B572-74492E8DBC51}|..\\Game\\Game.csproj|d:\\nguyenquangtruong_2123110098_c#\\nguyenquangtruong_2123110098_c#\\game\\gameoverform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A3AB1AE-5A87-4ED0-B572-74492E8DBC51}|..\\Game\\Game.csproj|d:\\nguyenquangtruong_2123110098_c#\\nguyenquangtruong_2123110098_c#\\game\\gameform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A3AB1AE-5A87-4ED0-B572-74492E8DBC51}|..\\Game\\Game.csproj|d:\\nguyenquangtruong_2123110098_c#\\nguyenquangtruong_2123110098_c#\\game\\gameform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A3AB1AE-5A87-4ED0-B572-74492E8DBC51}|..\\Game\\Game.csproj|d:\\nguyenquangtruong_2123110098_c#\\nguyenquangtruong_2123110098_c#\\game\\introform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A3AB1AE-5A87-4ED0-B572-74492E8DBC51}|..\\Game\\Game.csproj|d:\\nguyenquangtruong_2123110098_c#\\nguyenquangtruong_2123110098_c#\\game\\gameform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11D33789-97BC-027A-FB26-7EC46A6D29CB}|Example13.csproj|d:\\nguyenquangtruong_2123110098_c#\\nguyenquangtruong_2123110098_c#\\example13\\presentation\\level3form.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11D33789-97BC-027A-FB26-7EC46A6D29CB}|Example13.csproj|solutionrelative:presentation\\level3form.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11D33789-97BC-027A-FB26-7EC46A6D29CB}|Example13.csproj|d:\\nguyenquangtruong_2123110098_c#\\nguyenquangtruong_2123110098_c#\\example13\\presentation\\level2form.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11D33789-97BC-027A-FB26-7EC46A6D29CB}|Example13.csproj|solutionrelative:presentation\\level2form.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11D33789-97BC-027A-FB26-7EC46A6D29CB}|Example13.csproj|d:\\nguyenquangtruong_2123110098_c#\\nguyenquangtruong_2123110098_c#\\example13\\data\\assetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11D33789-97BC-027A-FB26-7EC46A6D29CB}|Example13.csproj|solutionrelative:data\\assetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11D33789-97BC-027A-FB26-7EC46A6D29CB}|Example13.csproj|d:\\nguyenquangtruong_2123110098_c#\\nguyenquangtruong_2123110098_c#\\example13\\business\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11D33789-97BC-027A-FB26-7EC46A6D29CB}|Example13.csproj|solutionrelative:business\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11D33789-97BC-027A-FB26-7EC46A6D29CB}|Example13.csproj|d:\\nguyenquangtruong_2123110098_c#\\nguyenquangtruong_2123110098_c#\\example13\\presentation\\level3form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11D33789-97BC-027A-FB26-7EC46A6D29CB}|Example13.csproj|solutionrelative:presentation\\level3form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11D33789-97BC-027A-FB26-7EC46A6D29CB}|Example13.csproj|d:\\nguyenquangtruong_2123110098_c#\\nguyenquangtruong_2123110098_c#\\example13\\presentation\\level2form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11D33789-97BC-027A-FB26-7EC46A6D29CB}|Example13.csproj|solutionrelative:presentation\\level2form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11D33789-97BC-027A-FB26-7EC46A6D29CB}|Example13.csproj|d:\\nguyenquangtruong_2123110098_c#\\nguyenquangtruong_2123110098_c#\\example13\\presentation\\level1form.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11D33789-97BC-027A-FB26-7EC46A6D29CB}|Example13.csproj|solutionrelative:presentation\\level1form.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11D33789-97BC-027A-FB26-7EC46A6D29CB}|Example13.csproj|d:\\nguyenquangtruong_2123110098_c#\\nguyenquangtruong_2123110098_c#\\example13\\presentation\\level1form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11D33789-97BC-027A-FB26-7EC46A6D29CB}|Example13.csproj|solutionrelative:presentation\\level1form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11D33789-97BC-027A-FB26-7EC46A6D29CB}|Example13.csproj|d:\\nguyenquangtruong_2123110098_c#\\nguyenquangtruong_2123110098_c#\\example13\\presentation\\introform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11D33789-97BC-027A-FB26-7EC46A6D29CB}|Example13.csproj|solutionrelative:presentation\\introform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11D33789-97BC-027A-FB26-7EC46A6D29CB}|Example13.csproj|D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Example13\\presentation\\introform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11D33789-97BC-027A-FB26-7EC46A6D29CB}|Example13.csproj|solutionrelative:presentation\\introform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 292,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Level3Form.cs",
+              "DocumentMoniker": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Example13\\Presentation\\Level3Form.cs",
+              "RelativeDocumentMoniker": "Presentation\\Level3Form.cs",
+              "ToolTip": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Example13\\Presentation\\Level3Form.cs",
+              "RelativeToolTip": "Presentation\\Level3Form.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T05:51:28.887Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IntroForm.Designer.cs",
+              "DocumentMoniker": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Game\\IntroForm.Designer.cs",
+              "RelativeDocumentMoniker": "..\\Game\\IntroForm.Designer.cs",
+              "ToolTip": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Game\\IntroForm.Designer.cs",
+              "RelativeToolTip": "..\\Game\\IntroForm.Designer.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAApwBUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T08:19:30.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Game\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Game\\Program.cs",
+              "ToolTip": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Game\\Program.cs",
+              "RelativeToolTip": "..\\Game\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T08:15:48.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IntroForm.cs",
+              "DocumentMoniker": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Example13\\Presentation\\IntroForm.cs",
+              "RelativeDocumentMoniker": "Presentation\\IntroForm.cs",
+              "ToolTip": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Example13\\Presentation\\IntroForm.cs",
+              "RelativeToolTip": "Presentation\\IntroForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T05:45:14.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GameForm.Designer.cs",
+              "DocumentMoniker": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Game\\GameForm.Designer.cs",
+              "RelativeDocumentMoniker": "..\\Game\\GameForm.Designer.cs",
+              "ToolTip": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Game\\GameForm.Designer.cs",
+              "RelativeToolTip": "..\\Game\\GameForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAH0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T08:16:29.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SoundService.cs",
+              "DocumentMoniker": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Game\\SoundService.cs",
+              "RelativeDocumentMoniker": "..\\Game\\SoundService.cs",
+              "ToolTip": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Game\\SoundService.cs",
+              "RelativeToolTip": "..\\Game\\SoundService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAASwB0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T08:18:02.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GameOverForm.Designer.cs",
+              "DocumentMoniker": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Game\\GameOverForm.Designer.cs",
+              "RelativeDocumentMoniker": "..\\Game\\GameOverForm.Designer.cs",
+              "ToolTip": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Game\\GameOverForm.Designer.cs",
+              "RelativeToolTip": "..\\Game\\GameOverForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T08:19:58.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GameOverForm.cs",
+              "DocumentMoniker": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Game\\GameOverForm.cs",
+              "RelativeDocumentMoniker": "..\\Game\\GameOverForm.cs",
+              "ToolTip": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Game\\GameOverForm.cs",
+              "RelativeToolTip": "..\\Game\\GameOverForm.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAlwA4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T08:19:46.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GameForm.cs",
+              "DocumentMoniker": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Game\\GameForm.cs",
+              "RelativeDocumentMoniker": "..\\Game\\GameForm.cs",
+              "ToolTip": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Game\\GameForm.cs",
+              "RelativeToolTip": "..\\Game\\GameForm.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAuwJoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T08:18:22.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IntroForm.cs",
+              "DocumentMoniker": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Game\\IntroForm.cs",
+              "RelativeDocumentMoniker": "..\\Game\\IntroForm.cs",
+              "ToolTip": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Game\\IntroForm.cs",
+              "RelativeToolTip": "..\\Game\\IntroForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T08:19:17.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GameForm.cs [Design]",
+              "DocumentMoniker": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Game\\GameForm.cs",
+              "RelativeDocumentMoniker": "..\\Game\\GameForm.cs",
+              "ToolTip": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Game\\GameForm.cs [Design]",
+              "RelativeToolTip": "..\\Game\\GameForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T08:15:02.645Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Level3Form.Designer.cs",
+              "DocumentMoniker": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Example13\\Presentation\\Level3Form.Designer.cs",
+              "RelativeDocumentMoniker": "Presentation\\Level3Form.Designer.cs",
+              "ToolTip": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Example13\\Presentation\\Level3Form.Designer.cs",
+              "RelativeToolTip": "Presentation\\Level3Form.Designer.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAtwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T07:58:43.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Example13\\Business\\GameManager.cs",
+              "RelativeDocumentMoniker": "Business\\GameManager.cs",
+              "ToolTip": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Example13\\Business\\GameManager.cs",
+              "RelativeToolTip": "Business\\GameManager.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAowDAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T06:16:22.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AssetService.cs",
+              "DocumentMoniker": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Example13\\Data\\AssetService.cs",
+              "RelativeDocumentMoniker": "Data\\AssetService.cs",
+              "ToolTip": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Example13\\Data\\AssetService.cs",
+              "RelativeToolTip": "Data\\AssetService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T05:55:44.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Level2Form.Designer.cs",
+              "DocumentMoniker": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Example13\\Presentation\\Level2Form.Designer.cs",
+              "RelativeDocumentMoniker": "Presentation\\Level2Form.Designer.cs",
+              "ToolTip": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Example13\\Presentation\\Level2Form.Designer.cs",
+              "RelativeToolTip": "Presentation\\Level2Form.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T05:50:47.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Level2Form.cs",
+              "DocumentMoniker": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Example13\\Presentation\\Level2Form.cs",
+              "RelativeDocumentMoniker": "Presentation\\Level2Form.cs",
+              "ToolTip": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Example13\\Presentation\\Level2Form.cs",
+              "RelativeToolTip": "Presentation\\Level2Form.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T05:50:42.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Level1Form.Designer.cs",
+              "DocumentMoniker": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Example13\\Presentation\\Level1Form.Designer.cs",
+              "RelativeDocumentMoniker": "Presentation\\Level1Form.Designer.cs",
+              "ToolTip": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Example13\\Presentation\\Level1Form.Designer.cs",
+              "RelativeToolTip": "Presentation\\Level1Form.Designer.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T05:46:10.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Level1Form.cs",
+              "DocumentMoniker": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Example13\\Presentation\\Level1Form.cs",
+              "RelativeDocumentMoniker": "Presentation\\Level1Form.cs",
+              "ToolTip": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Example13\\Presentation\\Level1Form.cs",
+              "RelativeToolTip": "Presentation\\Level1Form.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAswB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T05:45:57.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IntroForm.Designer.cs",
+              "DocumentMoniker": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Example13\\Presentation\\IntroForm.Designer.cs",
+              "RelativeDocumentMoniker": "Presentation\\IntroForm.Designer.cs",
+              "ToolTip": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Example13\\Presentation\\IntroForm.Designer.cs",
+              "RelativeToolTip": "Presentation\\IntroForm.Designer.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T05:45:36.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IntroForm.cs [Design]",
+              "DocumentMoniker": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Example13\\Presentation\\IntroForm.cs",
+              "RelativeDocumentMoniker": "Presentation\\IntroForm.cs",
+              "ToolTip": "D:\\NguyenQuangTruong_2123110098_C#\\NguyenQuangTruong_2123110098_C#\\Example13\\Presentation\\IntroForm.cs [Design]",
+              "RelativeToolTip": "Presentation\\IntroForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T05:35:33.872Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 108,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

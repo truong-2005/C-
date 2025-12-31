@@ -1,0 +1,26 @@
+[
+  {
+    "Id": "R001",
+    "RoomName": "Phòng 101",
+    "Price": 1500000,
+    "IsOccupied": false
+  },
+  {
+    "Id": "R002",
+    "RoomName": "Phòng 102",
+    "Price": 1800000,
+    "IsOccupied": true
+  },
+  {
+    "Id": "R003",
+    "RoomName": "Phòng 201",
+    "Price": 2000000,
+    "IsOccupied": false
+  },
+  {
+    "Id": "R004",
+    "RoomName": "Phòng 202",
+    "Price": 2200000,
+    "IsOccupied": true
+  }
+]

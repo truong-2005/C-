@@ -1,0 +1,392 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|d:\\quanlynhatro\\quanlynhatro\\formmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|solutionrelative:formmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|d:\\quanlynhatro\\quanlynhatro\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|solutionrelative:formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|d:\\quanlynhatro\\quanlynhatro\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|solutionrelative:models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|d:\\quanlynhatro\\quanlynhatro\\data\\rooms.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|solutionrelative:data\\rooms.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|d:\\quanlynhatro\\quanlynhatro\\formtenant.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|solutionrelative:formtenant.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|d:\\quanlynhatro\\quanlynhatro\\formtenant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|solutionrelative:formtenant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|d:\\quanlynhatro\\quanlynhatro\\formcontract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|solutionrelative:formcontract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|d:\\quanlynhatro\\quanlynhatro\\formbill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|solutionrelative:formbill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|d:\\quanlynhatro\\quanlynhatro\\formbill.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|solutionrelative:formbill.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|d:\\quanlynhatro\\quanlynhatro\\formcontract.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|solutionrelative:formcontract.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|d:\\quanlynhatro\\quanlynhatro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|d:\\quanlynhatro\\quanlynhatro\\data\\contracts.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|solutionrelative:data\\contracts.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|d:\\quanlynhatro\\quanlynhatro\\data\\tenants.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|solutionrelative:data\\tenants.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|d:\\quanlynhatro\\quanlynhatro\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|d:\\quanlynhatro\\quanlynhatro\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|d:\\quanlynhatro\\quanlynhatro\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|solutionrelative:viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|d:\\quanlynhatro\\quanlynhatro\\viewmodels\\roomviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|solutionrelative:viewmodels\\roomviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|d:\\quanlynhatro\\quanlynhatro\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|solutionrelative:viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|d:\\quanlynhatro\\quanlynhatro\\services\\jsonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|solutionrelative:services\\jsonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|d:\\quanlynhatro\\quanlynhatro\\models\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|solutionrelative:models\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|d:\\quanlynhatro\\quanlynhatro\\models\\tenant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CE2D79C-3D1D-437B-AE64-125ABA165E69}|Quanlynhatro.csproj|solutionrelative:models\\tenant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 292,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormMain.cs",
+              "DocumentMoniker": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\FormMain.cs",
+              "RelativeDocumentMoniker": "FormMain.cs",
+              "ToolTip": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\FormMain.cs",
+              "RelativeToolTip": "FormMain.cs",
+              "ViewState": "AgIAANUAAAAAAAAAAAAQwN0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T14:08:09.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormBill.cs",
+              "DocumentMoniker": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\FormBill.cs",
+              "RelativeDocumentMoniker": "FormBill.cs",
+              "ToolTip": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\FormBill.cs",
+              "RelativeToolTip": "FormBill.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAMwBsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T14:29:05.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormBill.Designer.cs",
+              "DocumentMoniker": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\FormBill.Designer.cs",
+              "RelativeDocumentMoniker": "FormBill.Designer.cs",
+              "ToolTip": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\FormBill.Designer.cs",
+              "RelativeToolTip": "FormBill.Designer.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAmwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T14:29:18.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormTenant.cs",
+              "DocumentMoniker": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\FormTenant.cs",
+              "RelativeDocumentMoniker": "FormTenant.cs",
+              "ToolTip": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\FormTenant.cs",
+              "RelativeToolTip": "FormTenant.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAqwIMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T14:16:57.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Room.cs",
+              "DocumentMoniker": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\Models\\Room.cs",
+              "RelativeDocumentMoniker": "Models\\Room.cs",
+              "ToolTip": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\Models\\Room.cs",
+              "RelativeToolTip": "Models\\Room.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T13:53:33.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "rooms.json",
+              "DocumentMoniker": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\Data\\rooms.json",
+              "RelativeDocumentMoniker": "Data\\rooms.json",
+              "ToolTip": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\Data\\rooms.json",
+              "RelativeToolTip": "Data\\rooms.json",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-30T14:01:23.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormMain.Designer.cs",
+              "DocumentMoniker": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\FormMain.Designer.cs",
+              "RelativeDocumentMoniker": "FormMain.Designer.cs",
+              "ToolTip": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\FormMain.Designer.cs",
+              "RelativeToolTip": "FormMain.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T14:08:52.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormTenant.Designer.cs",
+              "DocumentMoniker": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\FormTenant.Designer.cs",
+              "RelativeDocumentMoniker": "FormTenant.Designer.cs",
+              "ToolTip": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\FormTenant.Designer.cs",
+              "RelativeToolTip": "FormTenant.Designer.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAmwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T14:17:19.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormContract.cs",
+              "DocumentMoniker": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\FormContract.cs",
+              "RelativeDocumentMoniker": "FormContract.cs",
+              "ToolTip": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\FormContract.cs",
+              "RelativeToolTip": "FormContract.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAMwCMAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T14:18:06.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormContract.Designer.cs",
+              "DocumentMoniker": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\FormContract.Designer.cs",
+              "RelativeDocumentMoniker": "FormContract.Designer.cs",
+              "ToolTip": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\FormContract.Designer.cs",
+              "RelativeToolTip": "FormContract.Designer.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAmwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T14:18:26.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T14:07:34.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T14:06:23.997Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Contract.cs",
+              "DocumentMoniker": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\Models\\Contract.cs",
+              "RelativeDocumentMoniker": "Models\\Contract.cs",
+              "ToolTip": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\Models\\Contract.cs",
+              "RelativeToolTip": "Models\\Contract.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T13:57:05.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "JsonService.cs",
+              "DocumentMoniker": "D:\\Quanlynhatro\\Quanlynhatro\\Services\\JsonService.cs",
+              "RelativeDocumentMoniker": "Services\\JsonService.cs",
+              "ToolTip": "D:\\Quanlynhatro\\Quanlynhatro\\Services\\JsonService.cs",
+              "RelativeToolTip": "Services\\JsonService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T13:55:29.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\BaseViewModel.cs",
+              "ToolTip": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "ViewModels\\BaseViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T13:57:23.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "contracts.json",
+              "DocumentMoniker": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\Data\\contracts.json",
+              "RelativeDocumentMoniker": "Data\\contracts.json",
+              "ToolTip": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\Data\\contracts.json",
+              "RelativeToolTip": "Data\\contracts.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-30T13:56:08.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "tenants.json",
+              "DocumentMoniker": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\Data\\tenants.json",
+              "RelativeDocumentMoniker": "Data\\tenants.json",
+              "ToolTip": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\Data\\tenants.json",
+              "RelativeToolTip": "Data\\tenants.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-30T13:55:55.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T14:06:25.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\MainViewModel.cs",
+              "ToolTip": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAxwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T13:57:43.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Tenant.cs",
+              "DocumentMoniker": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\Models\\Tenant.cs",
+              "RelativeDocumentMoniker": "Models\\Tenant.cs",
+              "ToolTip": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\Models\\Tenant.cs",
+              "RelativeToolTip": "Models\\Tenant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T13:56:55.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RoomViewModel.cs",
+              "DocumentMoniker": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\ViewModels\\RoomViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\RoomViewModel.cs",
+              "ToolTip": "D:\\QuanLyNhaTro\\QuanLyNhaTro\\ViewModels\\RoomViewModel.cs",
+              "RelativeToolTip": "ViewModels\\RoomViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T13:57:31.155Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

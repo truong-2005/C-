@@ -1,0 +1,5 @@
+D:\NguyenQuangTruong_2123110098_C#\NguyenQuangTruong_2123110098_C#\Example13\obj\Debug\net9.0-windows7.0\Example13.GeneratedMSBuildEditorConfig.editorconfig
+D:\NguyenQuangTruong_2123110098_C#\NguyenQuangTruong_2123110098_C#\Example13\obj\Debug\net9.0-windows7.0\Example13.AssemblyInfoInputs.cache
+D:\NguyenQuangTruong_2123110098_C#\NguyenQuangTruong_2123110098_C#\Example13\obj\Debug\net9.0-windows7.0\Example13.AssemblyInfo.cs
+D:\NguyenQuangTruong_2123110098_C#\NguyenQuangTruong_2123110098_C#\Example13\obj\Debug\net9.0-windows7.0\Example13.csproj.CoreCompileInputs.cache
+D:\NguyenQuangTruong_2123110098_C#\NguyenQuangTruong_2123110098_C#\Example13\obj\Debug\net9.0-windows7.0\Example13.sourcelink.json

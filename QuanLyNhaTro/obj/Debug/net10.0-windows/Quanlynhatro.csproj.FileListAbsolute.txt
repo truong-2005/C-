@@ -1,0 +1,16 @@
+D:\Quanlynhatro\Quanlynhatro\bin\Debug\net10.0-windows\Quanlynhatro.exe
+D:\Quanlynhatro\Quanlynhatro\bin\Debug\net10.0-windows\Quanlynhatro.deps.json
+D:\Quanlynhatro\Quanlynhatro\bin\Debug\net10.0-windows\Quanlynhatro.runtimeconfig.json
+D:\Quanlynhatro\Quanlynhatro\bin\Debug\net10.0-windows\Quanlynhatro.dll
+D:\Quanlynhatro\Quanlynhatro\bin\Debug\net10.0-windows\Quanlynhatro.pdb
+D:\Quanlynhatro\Quanlynhatro\obj\Debug\net10.0-windows\Quanlynhatro.Form1.resources
+D:\Quanlynhatro\Quanlynhatro\obj\Debug\net10.0-windows\Quanlynhatro.csproj.GenerateResource.cache
+D:\Quanlynhatro\Quanlynhatro\obj\Debug\net10.0-windows\Quanlynhatro.GeneratedMSBuildEditorConfig.editorconfig
+D:\Quanlynhatro\Quanlynhatro\obj\Debug\net10.0-windows\Quanlynhatro.AssemblyInfoInputs.cache
+D:\Quanlynhatro\Quanlynhatro\obj\Debug\net10.0-windows\Quanlynhatro.AssemblyInfo.cs
+D:\Quanlynhatro\Quanlynhatro\obj\Debug\net10.0-windows\Quanlynhatro.csproj.CoreCompileInputs.cache
+D:\Quanlynhatro\Quanlynhatro\obj\Debug\net10.0-windows\Quanlynhatro.dll
+D:\Quanlynhatro\Quanlynhatro\obj\Debug\net10.0-windows\refint\Quanlynhatro.dll
+D:\Quanlynhatro\Quanlynhatro\obj\Debug\net10.0-windows\Quanlynhatro.pdb
+D:\Quanlynhatro\Quanlynhatro\obj\Debug\net10.0-windows\Quanlynhatro.genruntimeconfig.cache
+D:\Quanlynhatro\Quanlynhatro\obj\Debug\net10.0-windows\ref\Quanlynhatro.dll
